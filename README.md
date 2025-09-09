@@ -1,38 +1,30 @@
 # 🧠 AI Agent Portfolio
 
-Welcome to my collection of intelligent automation solutions! I specialize in creating AI agents that solve real-world productivity challenges, from content generation to data management. Each agent is designed with user experience in mind, featuring seamless integrations and intuitive workflows that transform how teams work. 
-
----
-
-## 👋 About Me
-
-I’m Shanice Stewart, based in Atlanta, where I founded Braid Labs to help businesses harness the power of agentic AI. With nearly a decade in UX research and strategy, I bring a human-centered lens to building AI systems that actually work for people.
-
-I specialize in designing multi-agent solutions that weave together scattered tools and data into cohesive, intelligent workflows. My mission is simple: to help businesses scale smarter, cut out busywork, and stay future-ready.
-
-My work has supported product teams, entrepreneurs, and enterprises alike — turning AI from a buzzword into a practical advantage.
+Welcome to my collection of intelligent automation solutions! I specialize in creating AI agents that solve real-world productivity challenges, from content generation to data processing and workflow automation. Each agent is designed with user experience in mind, featuring seamless integrations and intuitive interfaces that make powerful AI accessible to everyone.
 
 ---
 
 ## 🚀 Featured AI Agents
 
 ### Webpage TL;DR  
-**Description**: Your secret weapon against information overload, synthesizing web pages into clear, concise summaries for quick consumption and enhanced productivity.
+**Description**: Your secret weapon against information overload, expertly synthesizing web pages into clear, concise summaries for quick consumption and enhanced productivity.
 
-**Use Case**: Quickly digest lengthy articles, research papers, or documentation without spending hours reading through everything.
+**Use Case**: Perfect for researchers, students, or professionals who need to quickly digest multiple articles, reports, or web content without spending hours reading.
 
 **Key Features:**
-- Real-time web data processing
+- Real-time web content processing
 - Browser extension integration
 - Instant summarization
 - User-friendly automation
 
+[🔗 Try it out](https://app.mindstudio.ai/agents/webpage-tldr-ceccd726)
+
 ---
 
 ### Email TL;DR  
-**Description**: Tackles productivity drain by distilling lengthy email threads into simple "TL;DR" lists, making internal communication effortless.
+**Description**: Tackles productivity drain by distilling lengthy email threads into simple "TL;DR" lists, making internal communication effortless and efficient.
 
-**Use Case**: Transform overwhelming email chains into digestible summaries for busy executives and team members.
+**Use Case**: Ideal for busy executives or team members who receive dozens of emails daily and need to quickly understand key points from long conversation threads.
 
 **Key Features:**
 - Email-triggered automation
@@ -40,38 +32,44 @@ My work has supported product teams, entrepreneurs, and enterprises alike — tu
 - Automated notifications
 - Seamless workflow integration
 
+[🔗 Try it out](https://app.mindstudio.ai/agents/email-tldr-f52058f0)
+
 ---
 
 ### Blog Post Generator  
-**Description**: Intelligent automation for scaling content production, generating complete blog posts on any topic to accelerate high-quality material creation.
+**Description**: A powerful tool for generating complete blog posts on any topic, allowing content teams to create high-quality material at an accelerated pace.
 
-**Use Case**: Content teams can produce multiple blog posts daily by simply providing topics and letting the AI handle the writing.
+**Use Case**: Content marketers and bloggers can input a topic and receive a fully-formed blog post, dramatically reducing content creation time from hours to minutes.
 
 **Key Features:**
 - Dynamic form-based interface
 - Customizable prompts
-- Topic-based content generation
-- Scalable content production
+- Complete blog post generation
+- Topic flexibility
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/blog-post-generator-875d40a7)
 
 ---
 
 ### Dynamic Content Generator  
-**Description**: The ultimate demonstration of adaptable content creation, analyzing webpages while prompting users to select content type and desired tone.
+**Description**: The ultimate demonstration of adaptable content creation that analyzes webpages and prompts users to select content type and tone for highly customized outputs.
 
-**Use Case**: Marketing teams can repurpose any webpage content into various formats (social posts, emails, ads) with different tones.
+**Use Case**: Marketing teams can transform any webpage into various content formats (social posts, emails, summaries) with different tones (professional, casual, technical).
 
 **Key Features:**
 - Multi-input workflows
-- Webpage analysis
-- Customizable content types and tones
-- Highly flexible automation
+- Customizable content types
+- Tone selection options
+- Webpage analysis integration
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/dynamic-content-generator-f16ab444)
 
 ---
 
 ### YouTube Summarizer  
-**Description**: Synthesizes video content and comment sections into clear, concise summaries, saving significant research time for content analysis.
+**Description**: A critical tool for synthesizing video content and comment sections into clear, concise summaries, saving significant research time for video analysis.
 
-**Use Case**: Researchers and marketers can quickly understand video trends and audience sentiment without watching hours of content.
+**Use Case**: Researchers, marketers, or content creators can quickly understand the key points of lengthy YouTube videos and gauge audience sentiment from comments.
 
 **Key Features:**
 - Video content analysis
@@ -79,25 +77,29 @@ My work has supported product teams, entrepreneurs, and enterprises alike — tu
 - Browser extension activation
 - Efficient information management
 
+[🔗 Try it out](https://app.mindstudio.ai/agents/youtube-summarizer-bc7fdc1e)
+
 ---
 
 ### Product Page FAQ Generator  
-**Description**: Scrapes product page content and generates clear, relevant Frequently Asked Questions with a single click, enhancing UX and SEO.
+**Description**: A critical solution for building professional websites by scraping product page content and generating clear, relevant Frequently Asked Questions with a single click.
 
-**Use Case**: E-commerce businesses can instantly create comprehensive FAQ sections for any product page.
+**Use Case**: E-commerce businesses and product managers can automatically create comprehensive FAQ sections that improve user experience and SEO rankings.
 
 **Key Features:**
 - Product page content scraping
 - Automated FAQ generation
-- Browser extension integration
+- Browser extension trigger
 - SEO optimization support
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/product-page-faq-generator-0c432699)
 
 ---
 
 ### New Lead Outreach Email Generator  
-**Description**: Generates personalized cold outreach emails by analyzing lead information, identifying pain points, and crafting compelling, tailored messages.
+**Description**: An invaluable asset for sales teams that generates personalized cold outreach emails by analyzing lead information, identifying pain points, and crafting compelling, tailored messages.
 
-**Use Case**: Sales teams can create highly personalized outreach campaigns that significantly improve response rates.
+**Use Case**: Sales representatives can input prospect details and receive highly personalized outreach emails that address specific pain points and increase response rates.
 
 **Key Features:**
 - Lead information analysis
@@ -105,122 +107,139 @@ My work has supported product teams, entrepreneurs, and enterprises alike — tu
 - Hyper-personalized content
 - Multi-step workflow automation
 
+[🔗 Try it out](https://app.mindstudio.ai/agents/new-lead-cold-email-generator-ff796a3f)
+
 ---
 
 ### Ask the Docs Chatbot  
-**Description**: Provides instant answers from complex data sources, acting as a responsive chatbot that simplifies information access through RAG implementation.
+**Description**: Designed to provide instant answers from complex data, acting as a responsive chatbot that simplifies information access through intelligent document processing.
 
-**Use Case**: Support teams can instantly answer customer questions by querying comprehensive documentation databases.
+**Use Case**: Teams with extensive documentation can allow employees to ask natural language questions and receive instant, accurate answers from their knowledge base.
 
 **Key Features:**
 - Retrieval-Augmented Generation (RAG)
 - Continuous chat workflows
-- Large PDF data processing
-- Intelligent query handling
+- PDF data source processing
+- Instant information retrieval
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/ask-the-docs-chatbot-60782857)
 
 ---
 
 ### Extract People > Google Sheet  
-**Description**: Scrapes web pages to extract key information about individuals and automatically populates structured data into Google Sheets.
+**Description**: Expertly scrapes web pages to extract key information about individuals and automatically populates it into Google Sheets for robust lead database building.
 
-**Use Case**: Recruiters and sales teams can build comprehensive lead databases from conference attendee pages or company directories.
+**Use Case**: Sales teams can automatically build prospect databases by extracting contact information from company websites, LinkedIn pages, or conference attendee lists.
 
 **Key Features:**
 - Web scraping automation
-- Data extraction and structuring
 - Google Sheets integration
-- API connectivity
+- Structured data extraction
+- External API connectivity
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/extract-people--google-sheet-2d5486df)
 
 ---
 
 ### LinkedIn Post Generator  
-**Description**: Transforms web articles into compelling, ready-to-publish LinkedIn posts complete with calls to action and direct platform integration.
+**Description**: An expert at transforming any web article into compelling, ready-to-publish LinkedIn posts complete with calls to action for consistent professional brand scaling.
 
-**Use Case**: Content marketers can maintain consistent LinkedIn presence by converting industry articles into engaging posts.
+**Use Case**: Professionals and thought leaders can convert industry articles into engaging LinkedIn content that positions them as knowledgeable voices in their field.
 
 **Key Features:**
 - Article-to-post transformation
-- Browser extension trigger
+- Direct LinkedIn integration
 - Human review checkpoints
-- Direct LinkedIn publishing
+- Browser extension trigger
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/linkedin-post-generator-a935004b)
 
 ---
 
 ### Monitor Website Changes  
-**Description**: Acts as a sentinel, monitoring websites for changes and providing detailed email summaries, turning manual monitoring into proactive automation.
+**Description**: Revolutionizes information monitoring by turning manual processes into proactive automation, acting as a sentinel that monitors websites and sends detailed email summaries of changes.
 
-**Use Case**: Competitors can track pricing changes, product launches, or policy updates on rival websites automatically.
+**Use Case**: Businesses can track competitor pricing, monitor industry news sites, or watch for updates on important regulatory pages without manual checking.
 
 **Key Features:**
-- Scheduled monitoring
-- Change detection
-- Email notifications
-- Proactive alerting system
+- Scheduled monitoring triggers
+- Change detection algorithms
+- Email notification system
+- Proactive automation
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/website-changes-11-0f1b819a)
 
 ---
 
 ### Email Response Agent  
-**Description**: Acts as a professional email assistant, intelligently drafting complete and context-aware responses to email threads.
+**Description**: Acts as a professional email assistant, intelligently drafting complete and context-aware responses to any email thread for enhanced communication efficiency.
 
-**Use Case**: Busy executives can maintain professional communication while saving hours on email composition.
+**Use Case**: Busy professionals can maintain consistent, professional email communication by having AI draft appropriate responses that they can review and send.
 
 **Key Features:**
-- Context-aware responses
-- Professional tone management
-- Thread analysis
-- End-to-end automation
+- Context-aware response generation
+- Professional tone consistency
+- Email thread analysis
+- Human-like communication
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/email-response-agent-07f6bd5f)
 
 ---
 
 ### Slack Channel Summary Agent  
-**Description**: Automated curator providing concise weekly summaries of Slack channel activity, helping teams stay aligned without message overload.
+**Description**: The ultimate productivity hack for staying on top of team conversations, providing concise weekly summaries of all Slack channel activity without message overload.
 
-**Use Case**: Remote teams can stay updated on important discussions across multiple channels without constant monitoring.
+**Use Case**: Team leaders and busy professionals can stay informed about important discussions across multiple Slack channels without reading every message.
 
 **Key Features:**
-- Weekly activity summaries
-- Cross-platform integration
+- Slack platform integration
+- Weekly automated summaries
 - Team alignment tools
-- Intelligent curation
+- Cross-platform connectivity
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/slack-channel-summary-agent-bb6e6793)
 
 ---
 
 ### Daily News Digest  
-**Description**: Personal news curator that automatically finds, summarizes, and delivers daily digests of top stories on specified topics.
+**Description**: A personal news curator that automatically finds, summarizes, and delivers daily digests of top stories on topics you care about, building competitive advantage through intelligent information gathering.
 
-**Use Case**: Industry professionals can stay informed about their sector with personalized news briefings delivered daily.
+**Use Case**: Executives and professionals can stay informed about industry trends, competitor news, or market developments with personalized daily briefings.
 
 **Key Features:**
-- Automated news gathering
-- Topic-based curation
+- Automated news curation
+- Topic customization
 - HTML newsletter generation
-- External data source integration
+- Multi-step workflow integration
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/daily-news-digest-70e699f6)
 
 ---
 
 ### Research Report Generator  
-**Description**: Comprehensive research automation tool for generating detailed reports and analysis.
+**Description**: A comprehensive solution for creating detailed research reports, transforming raw data and sources into professional, structured documents.
 
-**Use Case**: Analysts and consultants can produce thorough research reports by automating data collection and synthesis.
+**Use Case**: Analysts and researchers can input multiple sources and receive well-organized reports with citations, analysis, and actionable insights.
 
 **Key Features:**
-- Automated research compilation
-- Data analysis and synthesis
+- Multi-source data processing
 - Professional report formatting
-- Multi-source integration
+- Research synthesis
+- Structured output generation
+
+[🔗 Try it out](https://app.mindstudio.ai/agents/research-report-generator-20-51c15820)
 
 ---
 
-## 📬 Contact Me
+## 📞 Contact Me
 
-Ready to transform your workflow with intelligent automation? I specialize in creating custom AI solutions that solve real business challenges and boost team productivity.
+Ready to streamline your workflows with intelligent automation? I specialize in creating custom AI solutions that solve real business challenges. Whether you need content generation, data processing, or workflow optimization, I can build the perfect AI agent for your needs.
 
-**Services I Offer:**
-- **Custom AI Agent Development**
-- **Workflow Automation Solutions**
-- **Multi-platform Integrations**
-- **Process Optimization Consulting**
+**I can help you with:**
+- **Custom AI agent development**
+- **Workflow automation solutions**
+- **Content generation systems**
+- **Data processing and analysis tools**
+- **Integration with existing platforms**
 
-[📧 Email Me](mailto:contact@example.com) or [💼 Connect on LinkedIn](https://www.linkedin.com/in/your-profile)
-
-*Let's build something amazing together!*
+[📬 Contact me](mailto:contact@example.com) or [Connect on LinkedIn](https://www.linkedin.com/in/your-profile) to discuss your next AI automation project!
