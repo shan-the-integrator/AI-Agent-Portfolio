@@ -1,6 +1,6 @@
 # 🧠 AI Agent Portfolio
 
-Welcome to my collection of intelligent automation solutions! I specialize in creating AI agents that solve real-world productivity challenges, from content generation to data management. Each agent is designed with user experience in mind, featuring seamless integrations and intuitive workflows that transform how teams work.
+Welcome to my collection of intelligent automation solutions! I specialize in creating AI agents that solve real-world productivity challenges, from content generation to data management. Each agent is designed with user experience in mind, featuring seamless integrations and intuitive workflows that transform how teams work. 
 
 ---
 
