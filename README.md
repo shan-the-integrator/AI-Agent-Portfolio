@@ -17,7 +17,7 @@ Welcome to my collection of intelligent automation solutions! I specialize in cr
 - Instant summarization
 - User-friendly automation
 
-[🔗 Try it out](https://app.mindstudio.ai/agents/webpage-tldr-ceccd726)
+[🔗 Try it out](https://app.mindstudio.ai/agents/webpage-tldr-ceccd726) 
 
 ---
 
@@ -32,7 +32,7 @@ Welcome to my collection of intelligent automation solutions! I specialize in cr
 - Automated notifications
 - Seamless workflow integration
 
-[🔗 Try it out](https://app.mindstudio.ai/agents/email-tldr-f52058f0)
+[🔗 Try it out](https://app.mindstudio.ai/agents/email-tldr-f52058f0). _Send an email thread to this trigger address: main-f52058f0@mindstudio-hooks.com_ 
 
 ---
 
@@ -182,7 +182,7 @@ Welcome to my collection of intelligent automation solutions! I specialize in cr
 - Email thread analysis
 - Human-like communication
 
-[🔗 Try it out](https://app.mindstudio.ai/agents/email-response-agent-07f6bd5f)
+[🔗 Try it out](https://app.mindstudio.ai/agents/email-response-agent-07f6bd5f). _Send an email to this trigger address: main-07f6bd5f@mindstudio-hooks.com_
 
 ---
 
